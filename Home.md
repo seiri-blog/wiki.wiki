@@ -1,8 +1,3 @@
----
-comments: true
-categories: ["Superbadge", "Trailhead", "Specialist"]
----
-
 # Trailhead Superbadge 日本語訳
 
 * Salesforce の Trailhead Superbadge (スーパーバッジ) の日本語訳です。公式の日本語訳(☁️)へのリンクも含みます。
